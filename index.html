@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.3.1/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <title>Seatwork 2</title>
+    <style>
+        body { 
+            background-image: url(https://i.pinimg.com/originals/7d/07/a2/7d07a255678962d30d8717dcf5dbd266.gif);
+            background-size: cover;
+        }
+        .card { 
+            background: rgb(155, 64, 64); padding: 25px; border-radius: 12px; 
+            box-shadow: 0 4px 15px rgba(53, 47, 47, 0.822); max-width: 500px; margin: auto; 
+        }
+        .list-card {
+            background: rgb(117, 158, 111); padding: 20px; border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.671); max-width: 500px;
+            margin: 20px auto; min-height: 50px;
+        }
+        h2 { 
+            text-align: center; margin-bottom: 5px; 
+        }
+        input, select { 
+            width: 100%; padding: 12px; margin: 8px 0; 
+            border: 1px solid #a05442; border-radius: 6px; box-sizing: border-box; 
+        }
+        .buttons { 
+            display: flex; gap: 10px; margin-top: 15px; 
+        }
+        .btn-add { 
+            background: #697e9c; color: white; flex: 1; border: none; padding: 12px; border-radius: 6px; cursor: pointer; font-weight: bold; 
+        }
+        .btn-show { 
+            background: #243528; color: white; flex: 1; border: none; padding: 12px; border-radius: 6px; cursor: pointer; font-weight: bold; 
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>𝑮𝒓𝒂𝒅𝒆 10 𝑪𝒍𝒂𝒔𝒔𝒎𝒂𝒕𝒆𝒔 𝑺𝒚𝒔𝒕𝒆𝒎</h1>
+        <input type="text" id="name-input" placeholder="𝙴𝚗𝚝𝚎𝚛 𝙽𝚊𝚖𝚎">
+        <select id="section-input">
+            <option value="𝗘𝗺𝗲𝗿𝗮𝗹𝗱">Emerald</option>
+            <option value="𝗥𝘂𝗯𝘆">Ruby</option>
+            <option value="𝗦𝗮𝗽𝗽𝗵𝗶𝗿𝗲">Sapphire</option>
+            <option value="𝗧𝗼𝗽𝗮𝘇">Topaz</option>
+        </select>
+        <input type="text" id="subject-input" placeholder="𝙵𝚊𝚟𝚘𝚛𝚒𝚝𝚎 𝚂𝚞𝚋𝚓𝚎𝚌𝚝">
+
+        <div class="buttons">
+            <button class="btn-add" py-click="add_new_classmate">ᴀᴅᴅ ᴄʟᴀꜱꜱᴍᴀᴛᴇ</button>
+            <button class="btn-show" py-click="show_all_classmates">ꜱʜᴏᴡ ʟɪꜱᴛ</button>
+        </div>
+    </div>
+
+    <div class="list-card">
+        <h2>𝘾𝙡𝙖𝙨𝙨𝙢𝙖𝙩𝙚 𝙇𝙞𝙨𝙩</h2>
+        <div id="output"></div>
+    </div>
+    
+    <py-script src="main.py"></py-script>
+</body>
+</html>
